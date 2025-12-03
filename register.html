@@ -19,6 +19,21 @@
         <label for="birthday">วันเกิด:</label>
         <input type="date" id="birthday" name="birthday" required />
 
+        <fieldset>
+          <legend>เพศ:</legend>
+          <label for="male">ชาย</label>
+          <input type="radio" id="male" name="gender" value="male" required />
+          <label for="female">หญิง</label>
+          <input
+            type="radio"
+            id="female"
+            name="gender"
+            value="female"
+            required
+          />
+          <label for="other">อื่นๆ</label>
+          <input type="radio" id="other" name="gender" value="other" required />
+        </fieldset>
         <!-- เพิ่มฟิลด์อื่นๆ -->
       </fieldset>
       <button type="submit">ส่งข้อมูล</button>
