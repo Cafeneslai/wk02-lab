@@ -37,7 +37,7 @@
         </fieldset>
 
         <!-- ประเทศ -->
-        <label for="country">ประเทศ</label>
+        <label for="country">ประเทศ:</label>
         <select id="country" name="country" required>
           <option value="">--เลือกประเทศ--</option>
           <option value="thailand">ประเทศไทย</option>
@@ -52,6 +52,11 @@
         <label for="about">ข้อมูลเพิ่มเติม:</label>
         <br />
         <textarea id="about" name="about" rows="4" cols="50"></textarea>
+
+        <!-- ยอมรับเงื่อนไข -->
+        <br />
+        <input type="checkbox" id="terms" name="terms" required />
+        <label for="terms">ฉันยอมรับเงื่อนไขการใช้บริการ</label>
       </fieldset>
       <button type="submit">ส่งข้อมูล</button>
       <button type="reset">ยกเลิก</button>
