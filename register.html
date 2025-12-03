@@ -19,6 +19,7 @@
         <label for="birthday">วันเกิด:</label>
         <input type="date" id="birthday" name="birthday" required />
 
+        <!-- เพศ -->
         <fieldset>
           <legend>เพศ:</legend>
           <label for="male">ชาย</label>
@@ -34,7 +35,17 @@
           <label for="other">อื่นๆ</label>
           <input type="radio" id="other" name="gender" value="other" required />
         </fieldset>
-        <!-- เพิ่มฟิลด์อื่นๆ -->
+
+        <!-- ประเทศ -->
+        <label for="country">ประเทศ</label>
+        <select id="country" name="country" required>
+          <option value="">--เลือกประเทศ--</option>
+          <option value="thailand">ประเทศไทย</option>
+          <option value="usa">สหรัฐอเมริกา</option>
+          <option value="uk">สหราชอาณาจักร</option>
+          <option value="australia">ออสเตรเลีย</option>
+          <option value="other">อื่นๆ</option>
+        </select>
       </fieldset>
       <button type="submit">ส่งข้อมูล</button>
       <button type="reset">ยกเลิก</button>
