@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+  </head>
+  <body>
+    <!-- TODO: สร้าง header -->
+    <header>
+      <h1>My Portfolio</h1>
+      <nav>
+        <ul>
+          <li><a href="#about">เกี่ยวกับฉัน</a></li>
+          <li><a href="#portfolio">ผลงาน</a></li>
+          <li><a href="#contact">ติดต่อ</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!-- TODO: สร้าง main ที่มี -->
+    <main>
+      <!-- About Section -->
+      <!-- - หัวข้อ -->
+      <!-- - รูปภาพตัวเอง <img> -->
+      <!-- - ข้อมูลประกอบ -->
+      <section id="about">
+        <h2>เกี่ยวกับฉัน</h2>
+        <img src="image/kubola.jpg" alt="รูปภาพของฉัน" />
+        <p>
+          สวัสดี ผมชื่อ นายพัชรพงษ์ สังข์กล่อม
+          ผมเป็นนิสิตมหาวิทยาลัยบูรพาที่มีความชื่นชอบในการสร้าง
+          เว็บไซต์ที่สวยงามและใช้งานง่าย
+        </p>
+      </section>
+
+      <!-- Portfolio Section -->
+      <!-- - List of projects ใช้ <figure> และ <figcaption> -->
+      <section id="portfolio">
+        <h2>ผลงานของฉัน</h2>
+        <figure>
+          <img src="project1.jpg" alt="โปรเจค 1" />
+          <figcaption>โปรเจค 1: เว็บไซต์ร้านค้าออนไลน์</figcaption>
+        </figure>
+        <figure>
+          <img src="project2.jpg" alt="โปรเจค 2" />
+          <figcaption>โปรเจค 2: บล็อกส่วนตัว</figcaption>
+        </figure>
+      </section>
+
+      <!-- Contact Section -->
+      <!-- - Contact form -->
+      <section id="contact">
+        <h2>ติดต่อฉัน</h2>
+        <form action="/contact" method="POST">
+          <label for="name">ชื่อ:</label>
+          <input type="text" id="name" name="name" required />
+          <br />
+          <label for="email">อีเมล:</label>
+          <input type="email" id="email" name="email" required />
+          <br />
+          <label for="message">ข้อความ:</label>
+          <br />
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            cols="50"
+            required
+          ></textarea>
+          <br />
+          <input type="submit" value="ส่งข้อความ" />
+        </form>
+      </section>
+    </main>
+    <!-- TODO: สร้าง footer -->
+    <footer>
+      <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+      <nav>
+        <ul>
+          <li><a href="#about">เกี่ยวกับฉัน</a></li>
+          <li><a href="#portfolio">ผลงาน</a></li>
+          <li><a href="#contact">ติดต่อ</a></li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>
